@@ -17,6 +17,8 @@ Tout d'abord, <http://starbound-fr.net/> repose sur
     <dd><a href="https://github.com">https://github.com</a> qui permet d’héberger le blog</dd>
     <dt>l'outil</dt>
     <dd><a href="https://git-scm.com/">git</a> (outil de gestion de version, normalement pour du code mais on peux trouver pleins d'autres utilisation dont celle-ci)</dd>
+    <dt>syntaxe de mise en forme</dt>
+    <dd><a href="http://kramdown.gettalong.org/syntax.html">kramdown</a> qui permet d'écrire et de mettre en forme avec un balisage léger. Cette syntaxe est dérivé du <a href="https://daringfireball.net/projects/markdown/syntax">markdown</a> et permet plus de choses</dd>
 </dl>
 
 Ce choix nous permets de nous soustraire à la location d'un hébergement web et d'ouvrir le blog à sa communauté en lui permettant de proposer ces contributions afin de libérer le temps des administrateurs qui n'en ont plus autant qu'avant. Et par la suite permettre à la communauté de s'auto-gérer, de vivre et d'évoluer sans besoins de ses administrateurs.
