@@ -22,3 +22,7 @@ tags:
 Concernant la cover (image à la une), ce serait vachement bien d'en avoir une. Voir [cette page](Uploader Des Images)
 
 Suite à l'entête, écrivez votre article dans la syntaxe choisie lors du choix de l'extension.
+
+-----
+
+Quand votre article est rédigé, corrigé et enregistré, cliquez sur le bouton `new pull request`
