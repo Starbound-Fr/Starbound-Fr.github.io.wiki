@@ -15,7 +15,7 @@ préférez les mp4
 
 Syntaxe markdown et html : 
 
-```
+```html
 <video controls>
   <source src="{{site.asset_path.uploads}}/ANNEE/MOIS/NOM_FICHIER.EXT)">
   Your browser does not support the video tag.
