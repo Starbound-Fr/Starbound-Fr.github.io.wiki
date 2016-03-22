@@ -10,6 +10,8 @@ Utilisez des jpeg en progressif autant que possible.
 
 Syntaxe markdown : `![alt text]({{site.asset_path.uploads}}/ANNEE/MOIS/NOM_FICHIER.EXT)`
 
+dimension des images de cover : 620px × 350px ça permet qu'elles passent bien en pour les deux formats de cover
+
 ## Vidéo
 préférez les mp4
 
