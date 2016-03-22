@@ -4,12 +4,20 @@ Pour cette partie avancé, il faut avoir remplis les [prerequis](Prerequis)
 ## Forker le dépôt
 À l'url suivante : <https://github.com/Starbound-Fr/Starbound-Fr.github.io> cliquez sur le bouton `fork`
 
-## Importer le dépôt
+### Importer le dépôt
 ```
 git clone https://github.com/[VOTRE-USERNAME]/Starbound-Fr.github.io.git Starbound-Fr.github.io
+# Allez prendre un café, le dépôt pèse bien lourd (>500Mo).
 cd Starbound-Fr.github.io
 git checkout -b NomUser_ModificationAVenir
 ```
+
+### Trucs à savoir
+Vu que vous avez remplis les prerequis, vous avez ruby et jekyll d'installé sur votre ordi. Du coup pour tester en local :
+- SHIFT+ClicDroit -> ouvrir une fenetre de commande ici
+- et tapez `jeckyll serve`
+- une fois que c'est build, accédez à l'adresse `localhost:4000` et admirez le site en local
+  - Quand vous mettrez des fichiers à jours jekyll s'en apercevra et reconstruira le site, attendez un peu pour observer les modifications
 
 ## Ajouter un article
 Créer un nouveau fichier texte dans le dossier _posts au format suivant : 
