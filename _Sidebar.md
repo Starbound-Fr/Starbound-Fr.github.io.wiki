@@ -7,3 +7,4 @@
 ---
 
 - [Uploader Des Images](Uploader-Des-Images)
+- [Licence des articles et des pages](Licence-des-articles-et-pages)
