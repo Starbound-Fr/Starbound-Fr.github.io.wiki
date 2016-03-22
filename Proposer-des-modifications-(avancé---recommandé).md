@@ -5,7 +5,7 @@ Pour cette partie avancé, il faut avoir remplis les [prerequis](Prerequis)
 À l'url suivante : <https://github.com/Starbound-Fr/Starbound-Fr.github.io> cliquez sur le bouton `fork`
 
 ### Importer le dépôt
-```
+```bash
 git clone https://github.com/[VOTRE-USERNAME]/Starbound-Fr.github.io.git Starbound-Fr.github.io
 # Allez prendre un café, le dépôt pèse bien lourd (>500Mo).
 cd Starbound-Fr.github.io
@@ -64,7 +64,7 @@ permalink: /permaliens de l'article/
 ```
 
 ## Une fois les éditions effectués
-```
+```bash
 git commit -m "message du commit"
 git push
 ```
