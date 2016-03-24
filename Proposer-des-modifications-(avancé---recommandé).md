@@ -15,7 +15,7 @@ git checkout -b NomUser_ModificationAVenir
 ### Trucs à savoir
 Vu que vous avez remplis les prerequis, vous avez ruby et jekyll d'installé sur votre ordi. Du coup pour tester en local :
 - SHIFT+ClicDroit -> ouvrir une fenetre de commande ici
-- et tapez `jeckyll serve`
+- et tapez `jekyll serve`
 - une fois que c'est build, accédez à l'adresse `localhost:4000` et admirez le site en local
   - Quand vous mettrez des fichiers à jours jekyll s'en apercevra et reconstruira le site, attendez un peu pour observer les modifications
 
