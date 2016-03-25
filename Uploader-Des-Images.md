@@ -4,6 +4,10 @@
 # Usage dans un article ou une page
 `{{site.asset_path.uploads}}/ANNEE/MOIS/NOM_FICHIER.EXT`
 
+dans le YAML (header de page) l'utilisation de variable est pour le moment impossible donc utilisez : 
+
+`/Assets/uploads/ANNEE/MOIS/NOM_FICHIER.EXT`
+
 # Règle globales
 ## Images
 Utilisez des jpeg en progressif autant que possible.
