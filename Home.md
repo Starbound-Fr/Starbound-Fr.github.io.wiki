@@ -3,7 +3,7 @@
 Ce wiki à pour but premier de vous expliquer, les contributeurs, comment vous pouvez nous proposer :
 
 - les traductions d'articles officiels
-- D'autres articles en rapport avec Startbound (tuto de modding par exemple)
+- D'autres articles en rapport avec Starbound (tuto de modding par exemple)
 
 ***
 
