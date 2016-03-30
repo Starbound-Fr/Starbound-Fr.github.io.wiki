@@ -32,4 +32,4 @@ Tout le monde peut lire et modifier les sources du blog (ses articles, sa prése
 2. Effectuer vos modifications.
 3. Envoyer votre pull-request (demande d'acceptations des modifications effectués)
 
-Ces opérations, leurs prérequis, ainsi que le workflow seront détaillés dans ce wiki.
+Ces opérations, leurs prérequis, ainsi que le workflow sont détaillés dans ce wiki dans les pages [Proposer Modifications Avancés](https://github.com/Starbound-Fr/Starbound-Fr.github.io/wiki/Proposer-des-modifications-(avanc%C3%A9---recommand%C3%A9)) et [Proposer Modification Simple](https://github.com/Starbound-Fr/Starbound-Fr.github.io/wiki/Proposer-des-modifications-(simple---peu-recommand%C3%A9))
