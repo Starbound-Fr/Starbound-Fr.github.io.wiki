@@ -6,5 +6,5 @@
 
 ---
 
-- [Uploader Des Images](Uploader-Des-Images)
+- [Uploader Des Médias](Uploader-des-Médias)
 - [Licence des articles et des pages](Licence-des-articles-et-pages)
