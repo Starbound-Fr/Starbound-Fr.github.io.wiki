@@ -28,14 +28,14 @@ Syntaxe markdown et html :
 </video>
 ```
 
-## Audiohtml
-preferez les mp3
+## Audio
+préférez les mp3
 
 Syntaxe markdown et html : 
 
 ```html
 <audio controls>
   <source src="{{site.asset_path.uploads}}/ANNEE/MOIS/NOM_FICHIER.EXT)">
-  Your browser does not support the audio element.
+  Your browser does not support the audio tag.
 </audio>
 ```
