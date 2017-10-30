@@ -30,6 +30,9 @@ année-mois-jour-nom-de-l-article.markdown
 Si vous choisissez l'extention `.html` c'est pour utiliser une syntaxe html    
 Je vous conseil d'utiliser .markdown ou .md pour utiliser la syntaxe Kramdown (Markdown étendu)
 
+### NB :
+Si c'est votre premier article, ajoutez vous dans le fichier `_data/authors.yml` en suivant les attributs des autres auteurs. Ça permettra d'afficher des informations plus détaillé que juste votre nom en marge des articles ;-)
+
 ### Entête du fichier
 ```yaml
 ---
